@@ -1,0 +1,181 @@
+.hero {
+  position: relative;
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  padding-top: 120px; 
+  padding-bottom: 60px;
+  overflow: hidden;
+  background-color: #F8FAFC; /* soft neutral background */
+}
+
+.hero-background {
+  display: none;
+}
+
+.hero-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+  width: 100%;
+}
+
+.hero-content {
+  max-width: 600px;
+  text-align: left;
+}
+
+.hero-image-right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image-wrapper-fancy {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  border-radius: 24px;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  border: 8px solid white;
+}
+
+.image-wrapper-fancy img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  /* Scale up slightly to crop out the Gemini watermark in the bottom right corner */
+  transform: scale(1.12);
+  transform-origin: top left;
+  transition: transform 0.5s ease;
+}
+
+.image-wrapper-fancy:hover img {
+  transform: scale(1.16);
+}
+
+.new-badge {
+  display: inline-block;
+  padding: 6px 14px;
+  background-color: #d6f2e8; /* Light mint/green */
+  border-radius: 20px;
+  margin-bottom: 24px;
+}
+
+.badge-text-new {
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.new-title {
+  font-size: 72px;
+  font-weight: 800;
+  color: #1a1c19;
+  line-height: 1.1;
+  letter-spacing: -2px;
+  margin-bottom: 24px;
+}
+
+.new-subtitle {
+  font-size: 20px;
+  color: #4a5568;
+  line-height: 1.6;
+  margin-bottom: 40px;
+  max-width: 500px;
+}
+
+.new-cta {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.pill-btn {
+  border-radius: 30px;
+  padding: 16px 32px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: white;
+  border: 1px solid var(--primary);
+}
+
+.btn-white {
+  background-color: white;
+  color: #1a1c19;
+  border: 1px solid #e2e8f0;
+}
+
+.btn-white:hover {
+  background-color: #f7fafc;
+}
+
+.hero-social-proof {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.avatars {
+  display: flex;
+}
+
+.avatar-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid white;
+  margin-left: -12px;
+  background-color: #e2e8f0;
+}
+
+.avatars .avatar-circle:first-child {
+  margin-left: 0;
+}
+
+.social-text {
+  font-size: 13px;
+  color: #4a5568;
+  font-weight: 500;
+}
+
+@media (max-width: 1024px) {
+  .hero-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .hero-content {
+    margin: 0 auto;
+    text-align: center;
+  }
+  .new-cta {
+    justify-content: center;
+  }
+  .hero-social-proof {
+    justify-content: center;
+  }
+  .new-title {
+    font-size: 56px;
+  }
+}
+
+@media (max-width: 768px) {
+  .new-title {
+    font-size: 48px;
+  }
+  .new-cta {
+    flex-direction: column;
+  }
+  .pill-btn {
+    width: 100%;
+  }
+}

@@ -1,0 +1,70 @@
+.problem {
+  background-color: var(--secondary);
+  color: white;
+}
+
+.problem h2 {
+  color: white;
+  font-size: 48px;
+  margin-bottom: 32px;
+}
+
+.problem .text-primary {
+  color: #60A5FA; /* Lighter blue for dark background */
+}
+
+.problem-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.problem-statement {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 24px;
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.problem-statement p {
+  font-size: 18px;
+  color: #E2E8F0;
+  line-height: 1.6;
+}
+
+.scenarios-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.scenario-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  border-radius: 12px;
+  font-size: 15px;
+  color: #CBD5E1;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.scenario-card:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(96, 165, 250, 0.3);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 900px) {
+  .problem-content {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 600px) {
+  .scenarios-grid {
+    grid-template-columns: 1fr;
+  }
+}
